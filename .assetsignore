@@ -1,0 +1,11 @@
+.git/
+.gitignore
+.github/
+.wrangler/
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+wrangler.toml
+wrangler.json
+wrangler.jsonc
